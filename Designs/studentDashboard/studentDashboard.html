@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TuneTime Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1D3557", // Deep Blue
+            "secondary": "#E63946", // Coral
+            "accent-light": "#A8DADC", // Light Blue-Gray
+            "accent-dark": "#457B9D", // Dark Gray
+            "background-light": "#F1FAEE", // Light Cream
+            "background-dark": "#101022",
+            "text-light": "#1D3557",
+            "text-dark": "#F1FAEE",
+            "text-subtle-light": "#457B9D",
+            "text-subtle-dark": "#A8DADC",
+            "card-light": "#FFFFFF",
+            "card-dark": "#19192C",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+    .material-symbols-outlined.fill {
+        font-variation-settings: 'FILL' 1;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden pb-24">
+<div class="flex flex-col gap-2 bg-background-light dark:bg-background-dark p-4 pb-2 sticky top-0 z-10">
+<div class="flex items-center h-12 justify-between">
+<h1 class="text-primary dark:text-text-dark text-xl font-bold">TuneTime</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-accent-light/50 text-primary dark:bg-card-dark dark:text-text-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-primary dark:text-text-dark">person</span>
+</button>
+</div>
+</div>
+<p class="text-text-light dark:text-text-dark tracking-light text-[28px] font-bold leading-tight">Welcome back, Alex!</p>
+</div>
+<div class="px-4 pt-5 pb-3">
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3">Your Progress</h2>
+<div class="bg-card-dark rounded-xl shadow-sm p-4">
+<div class="flex justify-between items-center mb-4">
+<p class="text-base font-bold text-text-dark">Practice Streak</p>
+<div class="flex items-center gap-1 text-accent-light text-sm">
+<span>This week</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</div>
+</div>
+<div class="flex justify-between items-end gap-2 text-center text-text-subtle-dark h-32">
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 bg-accent-dark/40 rounded-full flex-1" style="height: 100%;">
+<div class="w-full bg-accent-light rounded-full" style="height: 60%;"></div>
+</div>
+<p class="text-xs">Mon</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 bg-accent-dark/40 rounded-full flex-1" style="height: 100%;">
+<div class="w-full bg-accent-light rounded-full" style="height: 85%;"></div>
+</div>
+<p class="text-xs">Tue</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 bg-accent-dark/40 rounded-full flex-1" style="height: 100%;">
+<div class="w-full bg-accent-light rounded-full" style="height: 40%;"></div>
+</div>
+<p class="text-xs">Wed</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 bg-accent-dark/40 rounded-full flex-1 relative" style="height: 100%;">
+<div class="w-full bg-secondary rounded-full" style="height: 95%;"></div>
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-secondary text-white text-xs font-bold px-2 py-0.5 rounded-full">Today</div>
+</div>
+<p class="text-xs font-bold text-text-dark">Thu</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 bg-accent-dark/40 rounded-full flex-1" style="height: 100%;"></div>
+<p class="text-xs">Fri</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 bg-accent-dark/40 rounded-full flex-1" style="height: 100%;"></div>
+<p class="text-xs">Sat</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 bg-accent-dark/40 rounded-full flex-1" style="height: 100%;"></div>
+<p class="text-xs">Sun</p>
+</div>
+</div>
+<div class="mt-6 grid grid-cols-2 gap-4 text-center">
+<div class="bg-background-dark p-3 rounded-lg">
+<p class="text-xl font-bold text-text-dark">4 days</p>
+<p class="text-sm text-text-subtle-dark">Current Streak</p>
+</div>
+<div class="bg-background-dark p-3 rounded-lg">
+<p class="text-xl font-bold text-text-dark">12 hours</p>
+<p class="text-sm text-text-subtle-dark">Total Practice</p>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Your Next Class</h2>
+<div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch p-4 pt-0 gap-4">
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl bg-card-light dark:bg-card-dark shadow-sm min-w-64">
+<div class="w-full bg-center bg-no-repeat aspect-[16/9] bg-cover rounded-t-xl flex flex-col" data-alt="A woman playing the piano in a sunlit room" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAv9iP-ei9HOrJe3OeZlOpdVrYu7nWIUvj8q7fhpN7CYmTvi9CfzMqPGpcDKjvIKqy2E4XZ6W8YgtYx4WsYQf77_e47kfctUZ_meEFPHn5q33ivIkYDJ-XUdEae7WqDOuOxJg9BT-gVpFF377UgkQ-bpmUaYVLmIk9dCG7NS5gzBUu8On7KlrD0LI9Eltmh_8dQC0UN2aYWjeCjlJCPvfjQmajbWuweX5u_Na-0vKrI2JQO4xNy-cPVtd__7s_YUtHpy0lRIx6xv4VZ');"></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">Piano with Sarah J.</p>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm font-normal leading-normal">Tomorrow at 4:00 PM</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Join Class</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl bg-card-light dark:bg-card-dark shadow-sm min-w-64">
+<div class="w-full bg-center bg-no-repeat aspect-[16/9] bg-cover rounded-t-xl flex flex-col" data-alt="Close up of a person's hands playing an acoustic guitar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCULmB--DOzSYqruoe2VDyAQIyzjEOthsulepZqzZUNDsTlDGxVlkVvN9Jss9P8Qn8irVt--BCj7y5q8jZNzBZ-BCQscPPwBFCWnXY7Is5TilM-ocx3H2HrKN3TCMOhfEkHBxusdyqF7fAG6jNDikZjBoWU15t4eB4sMDxhQ2bfQdR9pKdJFbwb1-OLS2JMwCz_UPUBkRPUajG0SynaOBuoCffu53deU5y2UZ4zPTwkTqGrRqJdDkJJ2PU0w3-GDeIsJtdst2u14Ch0');"></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal">Guitar - Level 2 with David L.</p>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm font-normal leading-normal">Friday at 6:30 PM</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Join Class</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Recent Messages</h2>
+<div class="flex flex-col px-4 gap-2">
+<div class="flex items-center gap-4 bg-card-light dark:bg-card-dark rounded-xl min-h-[72px] p-3 justify-between shadow-sm">
+<div class="flex items-center gap-4">
+<img class="rounded-full h-12 w-12 object-cover" data-alt="Profile picture of Mark R." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl-Rizpo6anLfTb4sOqrbgut5F-uuyHvLmXMX1kxVXF0vPNBBmGaWYPxknKVqc6kwsD6OrrTugphu1V_AyRIfFMUj_oK5tF0tY-t31hUzoDj7Df7980VELls1llKOEuoDYoW-lQZKlCUXoeKsT3IXYdWY06K2NiVapsSP2CTgpp_J6aixfV0ubdI6ZSasLscQmRqbzFCvMCo1qGHH_7jMz-BtKNUfqjxXzyxHOdJJsuaxkksuBvj5wGFP-9ZQIZRoo2XGcnq8GWpyG"/>
+<div class="flex flex-col justify-center">
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal line-clamp-1">Mark R.</p>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm font-normal leading-normal line-clamp-2">Great job on the practice session today!</p>
+</div>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-xs font-normal leading-normal">2h ago</p>
+<div class="h-2 w-2 rounded-full bg-secondary mt-1 ml-auto"></div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-card-light dark:bg-card-dark rounded-xl min-h-[72px] p-3 justify-between shadow-sm">
+<div class="flex items-center gap-4">
+<img class="rounded-full h-12 w-12 object-cover" data-alt="Profile picture of Sarah J." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbRcncAL6SbfiMQiGbaBQkQG8FNS-4_Y6gy4PKb4gv1JSQKiaM5RGUDxI90hl38GBW1RN9PfzDN1FHS8AjOSuaA_3q8k9r31xn92EkuqHVpf9vAe2ylSVK3SQzNFLMOHlLKEe_1wVYk5ZvNeJmbecm4mHI0b2ZWI_o5OHMdrU-R91do4-iBHHKryYdgUDVInO_h8TOc56b92hXFjRX6ELLRPyzYLkKNn-eTcqG27iIwuFOe_NBYg-AWDJt09o09vi0FHcoqittBztJ"/>
+<div class="flex flex-col justify-center">
+<p class="text-text-light dark:text-text-dark text-base font-bold leading-normal line-clamp-1">Sarah J.</p>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm font-normal leading-normal line-clamp-2">Here is the sheet music we talked about.</p>
+</div>
+</div>
+<div class="shrink-0">
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-xs font-normal leading-normal">1d ago</p>
+</div>
+</div>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">New from Your Instructors</h2>
+<div class="flex flex-col px-4 gap-2">
+<div class="flex items-center gap-4 bg-card-light dark:bg-card-dark rounded-xl p-4 min-h-[72px] shadow-sm">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-accent-light/50 dark:bg-accent-light/20">
+<span class="material-symbols-outlined text-primary dark:text-accent-light">picture_as_pdf</span>
+</div>
+<div class="flex-grow">
+<p class="text-text-light dark:text-text-dark font-medium leading-normal">Guitar Tablature.pdf</p>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm">Shared by Mark R. - Today</p>
+</div>
+<span class="material-symbols-outlined text-text-subtle-light dark:text-text-subtle-dark">download</span>
+</div>
+<div class="flex items-center gap-4 bg-card-light dark:bg-card-dark rounded-xl p-4 min-h-[72px] shadow-sm">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-accent-light/50 dark:bg-accent-light/20">
+<span class="material-symbols-outlined text-primary dark:text-accent-light">videocam</span>
+</div>
+<div class="flex-grow">
+<p class="text-text-light dark:text-text-dark font-medium leading-normal">Warm-up Exercise Video</p>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm">Shared by Sarah J. - Yesterday</p>
+</div>
+<span class="material-symbols-outlined text-text-subtle-light dark:text-text-subtle-dark">download</span>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 h-20 bg-card-light/90 dark:bg-card-dark/90 backdrop-blur-sm border-t border-gray-200/50 dark:border-white/10">
+<div class="flex h-full items-center justify-around">
+<a class="flex flex-col items-center gap-1 text-primary dark:text-accent-light" href="#">
+<span class="material-symbols-outlined fill">home</span>
+<span class="text-xs font-bold">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-subtle-light dark:text-text-subtle-dark" href="#">
+<span class="material-symbols-outlined">school</span>
+<span class="text-xs font-medium">Instructors</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-subtle-light dark:text-text-subtle-dark" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-xs font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-subtle-light dark:text-text-subtle-dark" href="#">
+<span class="material-symbols-outlined">folder</span>
+<span class="text-xs font-medium">Library</span>
+</a>
+</div>
+</div>
+</div>
+
+</body></html>

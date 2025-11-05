@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TuneTime - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2C3E50",
+                        "accent": "#E76F51",
+                        "text-dark": "#34495E",
+                        "background-light": "#F4F4F9",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-center bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="absolute inset-0 z-0 h-full w-full bg-cover bg-center" data-alt="Abstract image of musical notes and sound waves" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB5G-MWs-zYRdAOPqU2ZLEZExOyl55Jg1Ct1OMfzGziG6fD7AE8-0VQBl76WcsDa4CLKJjnPnFHzjlZxpkooqe2yq_e-bBDPKdtCb3J4dOe_ZGDAafJrVRxbjbFOSno5NtWBxjWwEYrRy_HdEIhKYL1ui5GeqMW70FQF4S7HOxwjkvwz-sSx1li8yluYvLCd0Yqm_ChnTUhkm5TYxft95CYEvZydVpxj_BcrNKcrzu5cOvs39W5twE8AAneoHVLMGxKoPJpdt7NZCTM');">
+<div class="absolute inset-0 bg-background-light/80 dark:bg-background-dark/90 backdrop-blur-sm"></div>
+</div>
+<div class="relative z-10 flex w-full max-w-md flex-col justify-center px-4 sm:px-6 lg:px-8">
+<div class="mx-auto flex w-full flex-col items-center py-10">
+<div class="flex items-center gap-3 pb-6">
+<span class="material-symbols-outlined text-4xl text-primary dark:text-accent">music_note</span>
+<h2 class="font-display text-4xl font-extrabold tracking-tight text-text-dark dark:text-white">TuneTime</h2>
+</div>
+<h1 class="text-text-dark dark:text-white tracking-light text-3xl font-bold leading-tight text-center pb-8">Welcome Back!</h1>
+<div class="w-full space-y-5">
+<label class="flex flex-col w-full">
+<p class="text-text-dark dark:text-white text-base font-medium leading-normal pb-2">Email Address</p>
+<div class="flex w-full flex-1 items-stretch rounded-DEFAULT">
+<div class="text-text-dark/60 dark:text-white/60 flex border border-text-dark/20 dark:border-white/20 bg-white dark:bg-background-dark items-center justify-center pl-4 rounded-l-DEFAULT border-r-0">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-dark dark:text-white focus:outline-0 focus:ring-2 focus:ring-accent/50 border border-text-dark/20 dark:border-white/20 bg-white dark:bg-background-dark h-14 placeholder:text-text-dark/40 dark:placeholder:text-white/40 p-4 rounded-l-none border-l-0 text-base font-normal leading-normal" placeholder="Enter your email" value=""/>
+</div>
+</label>
+<label class="flex flex-col w-full">
+<p class="text-text-dark dark:text-white text-base font-medium leading-normal pb-2">Password</p>
+<div class="flex w-full flex-1 items-stretch rounded-DEFAULT">
+<div class="text-text-dark/60 dark:text-white/60 flex border border-text-dark/20 dark:border-white/20 bg-white dark:bg-background-dark items-center justify-center pl-4 rounded-l-DEFAULT border-r-0">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-DEFAULT text-text-dark dark:text-white focus:outline-0 focus:ring-2 focus:ring-accent/50 border border-text-dark/20 dark:border-white/20 bg-white dark:bg-background-dark h-14 placeholder:text-text-dark/40 dark:placeholder:text-white/40 p-4 rounded-l-none rounded-r-none border-x-0 text-base font-normal leading-normal" placeholder="Enter your password" type="password" value=""/>
+<div class="text-text-dark/60 dark:text-white/60 flex border border-text-dark/20 dark:border-white/20 bg-white dark:bg-background-dark items-center justify-center pr-4 rounded-r-DEFAULT border-l-0 cursor-pointer">
+<span class="material-symbols-outlined">visibility_off</span>
+</div>
+</div>
+</label>
+</div>
+<div class="w-full text-right mt-3">
+<a class="text-accent text-sm font-medium leading-normal underline" href="#">Forgot Password?</a>
+</div>
+<div class="w-full pt-8">
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 bg-primary text-white text-lg font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors duration-200">
+<span class="truncate">Login</span>
+</button>
+</div>
+<div class="relative flex w-full items-center justify-center py-8">
+<div class="absolute h-px w-full bg-text-dark/20 dark:bg-white/20"></div>
+<span class="relative bg-background-light dark:bg-background-dark px-4 text-sm text-text-dark/60 dark:text-white/60">OR</span>
+</div>
+<div class="w-full space-y-4">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-5 bg-white dark:bg-background-dark border border-text-dark/20 dark:border-white/20 text-text-dark dark:text-white text-base font-medium leading-normal gap-3 hover:bg-text-dark/5 dark:hover:bg-white/5 transition-colors duration-200">
+<img class="h-5 w-5" data-alt="Google logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXITX8T7yQk4iRc3opnJu911dsKlAgD74KeFTo2Z8M8dXDTMzKbIS_gjVPt__bt0ikj3YArABP34fMH2ZXD-9XXa_hD57nlbjkoimJNtBL3zBwtOu4988KS-yB-4N5I3UYY5ubnWM8Bohb2iWyZRh_gTRDyYDiL0GIYYezfMYP937ZqEbbylLEcf8Uj1Xu3AGER1l5Ww1w2x6qegsMQzlCsfl6xp8MBImPstN1naa2UPbxANmCkNx6wl4CfMbb3GywB0Z6SGjIUUvq"/>
+<span class="truncate">Continue with Google</span>
+</button>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-5 bg-white dark:bg-background-dark border border-text-dark/20 dark:border-white/20 text-text-dark dark:text-white text-base font-medium leading-normal gap-3 hover:bg-text-dark/5 dark:hover:bg-white/5 transition-colors duration-200">
+<svg class="h-5 w-5 fill-current" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.032 9.423c-.718 0-1.42.065-2.12.195-.456.09-.764.51-.673.966.09.455.51.764.965.673.61-.117 1.225-.173 1.828-.173.682 0 1.25.065 1.772.195.455.082.883-.195.965-.648.082-.456-.195-.883-.648-.966-.567-.117-1.19-.173-1.895-.173ZM20.92 14.536c-1.42-3.32-4.14-5.34-7.46-5.34-1.278 0-2.47.33-3.535.918-.38.22-.843.082-1.062-.303-.22-.38-.082-.843.303-1.063C10.298 8.12 11.75 7.69 13.46 7.69c3.75 0 6.84 2.295 8.44 6.002-.328 1.42-.876 2.76-1.63 3.99-.328.53-.943.69-1.472.36-.53-.328-.69-.943-.36-1.472.648-1.072 1.108-2.215 1.385-3.462.022-.09.043-.173.065-.26ZM7.143 19.34c.38-.24.843-.102 1.063.28.22.38.102.843-.28 1.063-1.05 2.05-1.84 2.2-2.18 2.21-.082 0-.153 0-.24 0-.476 0-1.13-.195-2.028-.588-1.21-.52-2.18-1.278-2.88-2.25-.7-.97-1.02-2.14-1.02-3.37s.28-2.31 1.02-3.26c.567-.78 1.4-1.42 2.5-1.928.328-.153.713-.022.867.303.153.328.022.713-.303.867-.918.432-1.61.965-2.09 1.63-.605.843-.843 1.75-.843 2.73s.28 2 .843 2.82c.63.876 1.472 1.54 2.56 2.005.78.348 1.34.498 1.63.52Z"></path></svg>
+<span class="truncate">Continue with Apple</span>
+</button>
+</div>
+<div class="pt-8 text-center">
+<p class="text-text-dark dark:text-white/80 text-base font-normal leading-normal">
+                        Don't have an account?
+                        <a class="font-bold text-accent underline" href="#">Sign Up</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

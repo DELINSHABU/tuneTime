@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Welcome to TuneTime</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1D3557", // Deep Blue
+            "secondary": "#E63946", // Coral
+            "accent-light": "#A8DADC", // Light Blue-Gray
+            "accent-dark": "#457B9D", // Dark Gray
+            "background-light": "#F1FAEE", // Light Cream
+            "background-dark": "#101022",
+            "text-light": "#1D3557",
+            "text-dark": "#F1FAEE",
+            "text-subtle-light": "#457B9D",
+            "text-subtle-dark": "#A8DADC",
+            "card-light": "#FFFFFF",
+            "card-dark": "#19192C",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-dark text-text-dark">
+<div class="relative flex h-screen min-h-[800px] w-full flex-col items-center justify-between overflow-hidden p-6 text-center">
+<div class="absolute inset-0 z-0 bg-cover bg-center opacity-20" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCULmB--DOzSYqruoe2VDyAQIyzjEOthsulepZqzZUNDsTlDGxVlkVvN9Jss9P8Qn8irVt--BCj7y5q8jZNzBZ-BCQscPPwBFCWnXY7Is5TilM-ocx3H2HrKN3TCMOhfEkHBxusdyqF7fAG6jNDikZjBoWU15t4eB4sMDxhQ2bfQdR9pKdJFbwb1-OLS2JMwCz_UPUBkRPUajG0SynaOBuoCffu53deU5y2UZ4zPTwkTqGrRqJdDkJJ2PU0w3-GDeIsJtdst2u14Ch0');"></div>
+<div class="absolute inset-0 z-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-background-dark/50"></div>
+<div class="relative z-10 flex w-full flex-col items-center pt-16">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl text-accent-light">music_note</span>
+<h1 class="text-3xl font-bold tracking-tight text-text-dark">TuneTime</h1>
+</div>
+<p class="mt-4 max-w-xs text-lg text-text-subtle-dark">Connect with music instructors and start your journey.</p>
+</div>
+<div class="relative z-10 flex w-full max-w-md flex-col items-center gap-8 pb-8">
+<div class="w-full">
+<p class="mb-4 text-base font-semibold text-text-dark">I am a...</p>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex flex-col items-center justify-center gap-3 rounded-xl border-2 border-accent-dark bg-card-dark py-6 transition-colors hover:bg-accent-dark/20">
+<span class="material-symbols-outlined text-4xl text-accent-light">school</span>
+<span class="font-bold text-text-dark">Student</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-3 rounded-xl border-2 border-accent-dark bg-card-dark py-6 transition-colors hover:bg-accent-dark/20">
+<span class="material-symbols-outlined text-4xl text-accent-light">co_present</span>
+<span class="font-bold text-text-dark">Teacher</span>
+</button>
+</div>
+</div>
+<div class="flex w-full flex-col gap-4">
+<button class="flex h-12 w-full cursor-pointer items-center justify-center overflow-hidden rounded-full bg-secondary text-base font-bold text-white">
+<span class="truncate">Create Account</span>
+</button>
+<p class="text-sm text-text-subtle-dark">Already have an account? <a class="font-bold text-accent-light hover:underline" href="#">Log In</a></p>
+</div>
+</div>
+</div>
+
+</body></html>

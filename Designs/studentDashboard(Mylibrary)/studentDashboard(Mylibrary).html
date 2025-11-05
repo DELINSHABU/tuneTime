@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TuneTime - My Library</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2C3E50",
+                        "accent": "#E76F51",
+                        "text-dark": "#34495E",
+                        "background-light": "#F4F4F9",
+                        "background-dark": "#101022",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="flex min-h-screen w-full flex-col group/design-root">
+<header class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 pt-6 pb-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-primary dark:text-accent">music_note</span>
+<h1 class="font-display text-3xl font-extrabold tracking-tight text-text-dark dark:text-white">My Library</h1>
+</div>
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-white dark:bg-white/10">
+<span class="material-symbols-outlined text-text-dark dark:text-white">search</span>
+</button>
+</div>
+</header>
+<main class="flex-grow px-4 pb-24">
+<div class="space-y-8">
+<section>
+<h2 class="text-xl font-bold text-text-dark dark:text-white mb-4">Piano Lessons with Ms. Davis</h2>
+<div class="space-y-3">
+<div class="flex items-center gap-4 rounded-DEFAULT bg-white dark:bg-white/5 p-4 shadow-sm">
+<div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-DEFAULT bg-accent/10">
+<span class="material-symbols-outlined text-accent text-2xl">music_note</span>
+</div>
+<div class="flex-grow overflow-hidden">
+<p class="truncate font-semibold text-text-dark dark:text-white">Classical Pieces Vol. 1</p>
+<p class="text-sm text-text-dark/60 dark:text-white/60">Sheet Music • PDF</p>
+</div>
+<div class="flex flex-shrink-0 items-center gap-1">
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">download</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-DEFAULT bg-white dark:bg-white/5 p-4 shadow-sm">
+<div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-DEFAULT bg-primary/10">
+<span class="material-symbols-outlined text-primary dark:text-sky-300 text-2xl">graphic_eq</span>
+</div>
+<div class="flex-grow overflow-hidden">
+<p class="truncate font-semibold text-text-dark dark:text-white">Blues Backing Track in C</p>
+<p class="text-sm text-text-dark/60 dark:text-white/60">Audio • MP3</p>
+</div>
+<div class="flex flex-shrink-0 items-center gap-1">
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">play_arrow</span>
+</button>
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">download</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-DEFAULT bg-white dark:bg-white/5 p-4 shadow-sm">
+<div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-DEFAULT bg-yellow-500/10">
+<span class="material-symbols-outlined text-yellow-500 text-2xl">description</span>
+</div>
+<div class="flex-grow overflow-hidden">
+<p class="truncate font-semibold text-text-dark dark:text-white">Lesson Notes - Oct 23</p>
+<p class="text-sm text-text-dark/60 dark:text-white/60">Notes • DOCX</p>
+</div>
+<div class="flex flex-shrink-0 items-center gap-1">
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">download</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-bold text-text-dark dark:text-white mb-4">Guitar 101 with Mr. Chen</h2>
+<div class="space-y-3">
+<div class="flex items-center gap-4 rounded-DEFAULT bg-white dark:bg-white/5 p-4 shadow-sm">
+<div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-DEFAULT bg-accent/10">
+<span class="material-symbols-outlined text-accent text-2xl">music_note</span>
+</div>
+<div class="flex-grow overflow-hidden">
+<p class="truncate font-semibold text-text-dark dark:text-white">Basic Chord Charts</p>
+<p class="text-sm text-text-dark/60 dark:text-white/60">Sheet Music • PDF</p>
+</div>
+<div class="flex flex-shrink-0 items-center gap-1">
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">download</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-4 rounded-DEFAULT bg-white dark:bg-white/5 p-4 shadow-sm">
+<div class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-DEFAULT bg-primary/10">
+<span class="material-symbols-outlined text-primary dark:text-sky-300 text-2xl">graphic_eq</span>
+</div>
+<div class="flex-grow overflow-hidden">
+<p class="truncate font-semibold text-text-dark dark:text-white">Rock Riff Practice</p>
+<p class="text-sm text-text-dark/60 dark:text-white/60">Audio • MP3</p>
+</div>
+<div class="flex flex-shrink-0 items-center gap-1">
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">play_arrow</span>
+</button>
+<button class="flex h-9 w-9 items-center justify-center rounded-full text-text-dark/80 dark:text-white/80 hover:bg-gray-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-xl">download</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 z-20 border-t border-text-dark/10 dark:border-white/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex max-w-md items-center justify-around px-4 pt-3 pb-5">
+<a class="flex flex-col items-center justify-center gap-1 text-text-dark/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-dark/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-xs font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-accent" href="#">
+<span class="material-symbols-outlined">folder</span>
+<span class="text-xs font-bold">Library</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-text-dark/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+
+</body></html>

@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": "user_1",
+      "email": "alex@email.com",
+      "name": "Alex P.",
+      "role": "student",
+      "profilePhotoUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&h=200&fit=crop",
+      "createdAt": "2025-01-15T10:00:00Z"
+    },
+    {
+      "id": "user_2",
+      "email": "sarah@email.com",
+      "name": "Sarah J.",
+      "role": "teacher",
+      "profilePhotoUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop",
+      "bio": "Professional piano instructor with 10+ years of experience. Specializing in classical and jazz piano.",
+      "instruments": ["piano", "jazz"],
+      "isVerified": true,
+      "rating": 4.8,
+      "experience": "10 years"
+    },
+    {
+      "id": "user_3",
+      "email": "mark@email.com",
+      "name": "Mark R.",
+      "role": "teacher",
+      "profilePhotoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop",
+      "bio": "Guitar enthusiast teaching beginners to advanced students. Rock, blues, and fingerstyle specialist.",
+      "instruments": ["guitar"],
+      "isVerified": true,
+      "rating": 4.9,
+      "experience": "8 years"
+    },
+    {
+      "id": "user_4",
+      "email": "david@email.com",
+      "name": "David L.",
+      "role": "teacher",
+      "profilePhotoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop",
+      "bio": "Acoustic guitar teacher focusing on classical and contemporary styles.",
+      "instruments": ["guitar"],
+      "isVerified": true,
+      "rating": 4.7,
+      "experience": "12 years"
+    },
+    {
+      "id": "user_5",
+      "email": "emily@email.com",
+      "name": "Emily Carter",
+      "role": "student",
+      "profilePhotoUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop",
+      "createdAt": "2025-02-01T14:30:00Z"
+    },
+    {
+      "id": "user_6",
+      "email": "michael@email.com",
+      "name": "Michael B.",
+      "role": "student",
+      "profilePhotoUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop",
+      "createdAt": "2025-01-20T09:00:00Z"
+    },
+    {
+      "id": "user_7",
+      "email": "chloe@email.com",
+      "name": "Chloe T.",
+      "role": "student",
+      "profilePhotoUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop",
+      "createdAt": "2025-01-25T16:00:00Z"
+    },
+    {
+      "id": "user_8",
+      "email": "james@email.com",
+      "name": "James Lee",
+      "role": "student",
+      "profilePhotoUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&h=200&fit=crop",
+      "createdAt": "2025-02-05T11:00:00Z"
+    },
+    {
+      "id": "admin_1",
+      "email": "admin@tunetime.com",
+      "name": "Sam Admin",
+      "role": "admin",
+      "profilePhotoUrl": "https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=200&h=200&fit=crop",
+      "createdAt": "2025-01-01T00:00:00Z"
+    }
+  ]
+}

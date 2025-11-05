@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TuneTime Booking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1D3557", // Deep Blue
+            "secondary": "#E63946", // Coral
+            "accent-light": "#A8DADC", // Light Blue-Gray
+            "accent-dark": "#457B9D", // Dark Gray
+            "background-light": "#F1FAEE", // Light Cream
+            "background-dark": "#101022",
+            "text-light": "#1D3557",
+            "text-dark": "#F1FAEE",
+            "text-subtle-light": "#457B9D",
+            "text-subtle-dark": "#A8DADC",
+            "card-light": "#FFFFFF",
+            "card-dark": "#19192C",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+    .material-symbols-outlined.fill {
+        font-variation-settings: 'FILL' 1;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark group/design-root overflow-x-hidden pb-32">
+<div class="flex flex-col gap-2 bg-background-dark p-4 pb-2 sticky top-0 z-20">
+<div class="flex items-center h-12 justify-between">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-card-dark text-text-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-text-dark">arrow_back</span>
+</button>
+<h1 class="text-text-dark text-xl font-bold absolute left-1/2 -translate-x-1/2">Book a Class</h1>
+<div class="flex w-10 items-center justify-end"></div>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4">
+<img class="rounded-full h-16 w-16 object-cover" data-alt="Profile picture of Sarah J." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbRcncAL6SbfiMQiGbaBQkQG8FNS-4_Y6gy4PKb4gv1JSQKiaM5RGUDxI90hl38GBW1RN9PfzDN1FHS8AjOSuaA_3q8k9r31xn92EkuqHVpf9vAe2ylSVK3SQzNFLMOHlLKEe_1wVYk5ZvNeJmbecm4mHI0b2ZWI_o5OHMdrU-R91do4-iBHHKryYdgUDVInO_h8TOc56b92hXFjRX6ELLRPyzYLkKNn-eTcqG27iIwuFOe_NBYg-AWDJt09o09vi0FHcoqittBztJ"/>
+<div>
+<h2 class="text-text-dark text-xl font-bold">Sarah J.</h2>
+<p class="text-text-subtle-dark text-base">Piano Instructor</p>
+</div>
+</div>
+<div class="px-4 pb-4">
+<h3 class="text-text-dark text-lg font-bold mb-3">Select a Class</h3>
+<div class="space-y-3">
+<button class="w-full text-left p-4 rounded-lg bg-card-dark border border-accent-dark">
+<p class="text-text-dark font-semibold">Piano for Beginners</p>
+<p class="text-text-subtle-dark text-sm">45 min · $50</p>
+</button>
+<button class="w-full text-left p-4 rounded-lg bg-card-dark border border-transparent">
+<p class="text-text-dark font-semibold">Intermediate Piano Theory</p>
+<p class="text-text-subtle-dark text-sm">60 min · $65</p>
+</button>
+</div>
+</div>
+<div class="px-4">
+<h3 class="text-text-dark text-lg font-bold mb-3">Select Date &amp; Time</h3>
+<div class="bg-card-dark rounded-xl p-4">
+<div class="flex items-center justify-between mb-4">
+<button class="text-text-subtle-dark">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<p class="font-bold text-text-dark">October 2024</p>
+<button class="text-text-subtle-dark">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7 gap-y-2 text-center text-sm text-text-subtle-dark">
+<span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+<span class="opacity-50">29</span><span class="opacity-50">30</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+<span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+<span>13</span><span>14</span>
+<span class="relative">
+<span class="bg-secondary text-white rounded-full h-8 w-8 flex items-center justify-center font-semibold">15</span>
+</span>
+<span>16</span><span>17</span><span>18</span><span>19</span>
+<span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span>
+<span>27</span><span class="relative">28<span class="absolute bottom-1 left-1/2 -translate-x-1/2 h-1 w-1 rounded-full bg-accent-light"></span></span><span class="relative">29<span class="absolute bottom-1 left-1/2 -translate-x-1/2 h-1 w-1 rounded-full bg-accent-light"></span></span><span>30</span><span>31</span><span class="opacity-50">1</span><span class="opacity-50">2</span>
+</div>
+</div>
+</div>
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden px-4 pt-4 gap-3">
+<button class="flex-shrink-0 px-4 py-2 rounded-full border border-accent-dark/50 text-text-subtle-dark">9:00 AM</button>
+<button class="flex-shrink-0 px-4 py-2 rounded-full bg-accent-light text-primary font-semibold">10:00 AM</button>
+<button class="flex-shrink-0 px-4 py-2 rounded-full border border-accent-dark/50 text-text-subtle-dark">2:00 PM</button>
+<button class="flex-shrink-0 px-4 py-2 rounded-full border border-accent-dark/50 text-text-subtle-dark">3:00 PM</button>
+<button class="flex-shrink-0 px-4 py-2 rounded-full border border-accent-dark/50 text-text-subtle-dark opacity-50 cursor-not-allowed">4:00 PM</button>
+</div>
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-background-dark/80 backdrop-blur-sm z-10 border-t border-white/10">
+<button class="flex w-full min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-secondary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Confirm Booking</span>
+</button>
+</div>
+</div>
+
+</body></html>

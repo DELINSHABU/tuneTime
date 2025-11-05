@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TuneTime Chat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1D3557", // Deep Blue
+            "secondary": "#E63946", // Coral
+            "accent-light": "#A8DADC", // Light Blue-Gray
+            "accent-dark": "#457B9D", // Dark Gray
+            "background-light": "#F1FAEE", // Light Cream
+            "background-dark": "#101022",
+            "text-light": "#1D3557",
+            "text-dark": "#F1FAEE",
+            "text-subtle-light": "#457B9D",
+            "text-subtle-dark": "#A8DADC",
+            "card-light": "#FFFFFF",
+            "card-dark": "#19192C",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1;
+    }
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-dark text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden pb-24">
+<div class="sticky top-0 z-20 flex h-20 items-center justify-between gap-4 border-b border-white/10 bg-card-dark/80 px-4 backdrop-blur-sm">
+<div class="flex items-center gap-3">
+<button class="flex h-10 w-10 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<img class="h-12 w-12 rounded-full object-cover" data-alt="Profile picture of Sarah J." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbRcncAL6SbfiMQiGbaBQkQG8FNS-4_Y6gy4PKb4gv1JSQKiaM5RGUDxI90hl38GBW1RN9PfzDN1FHS8AjOSuaA_3q8k9r31xn92EkuqHVpf9vAe2ylSVK3SQzNFLMOHlLKEe_1wVYk5ZvNeJmbecm4mHI0b2ZWI_o5OHMdrU-R91do4-iBHHKryYdgUDVInO_h8TOc56b92hXFjRX6ELLRPyzYLkKNn-eTcqG27iIwuFOe_NBYg-AWDJt09o09vi0FHcoqittBztJ"/>
+<div>
+<h1 class="text-lg font-bold">Sarah J.</h1>
+<p class="text-sm text-text-subtle-dark">Online</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center">
+<span class="material-symbols-outlined">call</span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-4 p-4">
+<div class="text-center text-xs text-text-subtle-dark">Today</div>
+<div class="flex items-start gap-3">
+<img class="mt-1 h-8 w-8 rounded-full object-cover" data-alt="Profile picture of Sarah J." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbRcncAL6SbfiMQiGbaBQkQG8FNS-4_Y6gy4PKb4gv1JSQKiaM5RGUDxI90hl38GBW1RN9PfzDN1FHS8AjOSuaA_3q8k9r31xn92EkuqHVpf9vAe2ylSVK3SQzNFLMOHlLKEe_1wVYk5ZvNeJmbecm4mHI0b2ZWI_o5OHMdrU-R91do4-iBHHKryYdgUDVInO_h8TOc56b92hXFjRX6ELLRPyzYLkKNn-eTcqG27iIwuFOe_NBYg-AWDJt09o09vi0FHcoqittBztJ"/>
+<div class="flex max-w-[75%] flex-col gap-1">
+<div class="rounded-xl rounded-tl-none bg-card-dark p-3">
+<p>Hi Alex! Just wanted to check in. How's the new piece coming along?</p>
+</div>
+<span class="text-xs text-text-subtle-dark">10:02 AM</span>
+</div>
+</div>
+<div class="flex flex-row-reverse items-start gap-3">
+<div class="flex max-w-[75%] flex-col items-end gap-1">
+<div class="rounded-xl rounded-tr-none bg-secondary p-3 text-white">
+<p>Hey Sarah! It's going well, but I'm struggling a bit with the bridge section. Could you take a look?</p>
+</div>
+<span class="text-xs text-text-subtle-dark">10:05 AM</span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<img class="mt-1 h-8 w-8 rounded-full object-cover" data-alt="Profile picture of Sarah J." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbRcncAL6SbfiMQiGbaBQkQG8FNS-4_Y6gy4PKb4gv1JSQKiaM5RGUDxI90hl38GBW1RN9PfzDN1FHS8AjOSuaA_3q8k9r31xn92EkuqHVpf9vAe2ylSVK3SQzNFLMOHlLKEe_1wVYk5ZvNeJmbecm4mHI0b2ZWI_o5OHMdrU-R91do4-iBHHKryYdgUDVInO_h8TOc56b92hXFjRX6ELLRPyzYLkKNn-eTcqG27iIwuFOe_NBYg-AWDJt09o09vi0FHcoqittBztJ"/>
+<div class="flex max-w-[75%] flex-col gap-1">
+<div class="rounded-xl rounded-tl-none bg-card-dark p-3">
+<p>Of course! Send over a short recording when you have a moment.</p>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<img class="mt-1 h-8 w-8 rounded-full object-cover" data-alt="Profile picture of Sarah J." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbRcncAL6SbfiMQiGbaBQkQG8FNS-4_Y6gy4PKb4gv1JSQKiaM5RGUDxI90hl38GBW1RN9PfzDN1FHS8AjOSuaA_3q8k9r31xn92EkuqHVpf9vAe2ylSVK3SQzNFLMOHlLKEe_1wVYk5ZvNeJmbecm4mHI0b2ZWI_o5OHMdrU-R91do4-iBHHKryYdgUDVInO_h8TOc56b92hXFjRX6ELLRPyzYLkKNn-eTcqG27iIwuFOe_NBYg-AWDJt09o09vi0FHcoqittBztJ"/>
+<div class="flex max-w-[75%] flex-col gap-1">
+<div class="flex w-60 items-center gap-3 rounded-xl rounded-tl-none bg-card-dark p-3">
+<div class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-accent-light/20">
+<span class="material-symbols-outlined text-accent-light">picture_as_pdf</span>
+</div>
+<div class="flex-grow">
+<p class="font-medium">Piano_Sonata.pdf</p>
+<p class="text-xs text-text-subtle-dark">1.2 MB</p>
+</div>
+<span class="material-symbols-outlined text-text-subtle-dark">download</span>
+</div>
+<span class="text-xs text-text-subtle-dark">10:07 AM</span>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 z-10 bg-background-dark p-2">
+<div class="flex items-center gap-2">
+<button class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-card-dark">
+<span class="material-symbols-outlined text-accent-light">add</span>
+</button>
+<div class="relative flex-1">
+<input class="w-full h-12 rounded-full border-none bg-card-dark pr-12 pl-4 text-text-dark placeholder-text-subtle-dark focus:ring-2 focus:ring-secondary" placeholder="Type a message..." type="text"/>
+<button class="absolute right-2 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-secondary">
+<span class="material-symbols-outlined text-white">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

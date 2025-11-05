@@ -1,0 +1,82 @@
+{
+  "messages": [
+    {
+      "id": "msg_1",
+      "chatId": "user_1_user_3",
+      "senderId": "user_3",
+      "receiverId": "user_1",
+      "text": "Great job on the practice session today!",
+      "timestamp": "2025-11-06T17:00:00Z",
+      "isRead": false
+    },
+    {
+      "id": "msg_2",
+      "chatId": "user_1_user_2",
+      "senderId": "user_2",
+      "receiverId": "user_1",
+      "text": "Here is the sheet music we talked about.",
+      "timestamp": "2025-11-05T14:00:00Z",
+      "isRead": true,
+      "fileUrl": "/files/sheet-music.pdf",
+      "fileName": "Piano Exercise #3.pdf"
+    },
+    {
+      "id": "msg_3",
+      "chatId": "user_1_user_2",
+      "senderId": "user_1",
+      "receiverId": "user_2",
+      "text": "Thank you! I'll practice this before our next lesson.",
+      "timestamp": "2025-11-05T14:30:00Z",
+      "isRead": true
+    },
+    {
+      "id": "msg_4",
+      "chatId": "user_1_user_3",
+      "senderId": "user_1",
+      "receiverId": "user_3",
+      "text": "Thanks Mark! I really enjoyed learning the new chord progression.",
+      "timestamp": "2025-11-06T17:15:00Z",
+      "isRead": false
+    },
+    {
+      "id": "msg_5",
+      "chatId": "user_6_user_2",
+      "senderId": "user_6",
+      "receiverId": "user_2",
+      "text": "Just wanted to confirm our lesson for tomorrow!",
+      "timestamp": "2025-11-06T18:45:00Z",
+      "isRead": false
+    },
+    {
+      "id": "msg_6",
+      "chatId": "user_6_user_3",
+      "senderId": "user_3",
+      "receiverId": "user_6",
+      "text": "Thanks for the new materials.",
+      "timestamp": "2025-11-06T17:00:00Z",
+      "isRead": false
+    },
+    {
+      "id": "msg_7",
+      "chatId": "user_1_user_3",
+      "senderId": "user_3",
+      "receiverId": "user_1",
+      "text": "",
+      "timestamp": "2025-11-06T12:00:00Z",
+      "isRead": true,
+      "fileUrl": "/files/guitar-tablature.pdf",
+      "fileName": "Guitar Tablature.pdf"
+    },
+    {
+      "id": "msg_8",
+      "chatId": "user_1_user_2",
+      "senderId": "user_2",
+      "receiverId": "user_1",
+      "text": "Here's a warm-up exercise video for you to practice.",
+      "timestamp": "2025-11-05T10:00:00Z",
+      "isRead": true,
+      "fileUrl": "/files/warmup-video.mp4",
+      "fileName": "Warm-up Exercise Video"
+    }
+  ]
+}

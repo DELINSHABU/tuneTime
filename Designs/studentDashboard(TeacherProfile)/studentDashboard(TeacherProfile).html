@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TuneTime Instructor Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1D3557", // Deep Blue
+            "secondary": "#E63946", // Coral
+            "accent-light": "#A8DADC", // Light Blue-Gray
+            "accent-dark": "#457B9D", // Dark Gray
+            "background-light": "#F1FAEE", // Light Cream
+            "background-dark": "#101022",
+            "text-light": "#1D3557",
+            "text-dark": "#F1FAEE",
+            "text-subtle-light": "#457B9D",
+            "text-subtle-dark": "#A8DADC",
+            "card-light": "#FFFFFF",
+            "card-dark": "#19192C",
+            "star-yellow": "#FFC700",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+    .material-symbols-outlined.fill {
+        font-variation-settings: 'FILL' 1;
+    }
+    .text-star-yellow { color: #FFC700; }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark group/design-root overflow-x-hidden pb-24">
+<div class="sticky top-0 z-10 flex h-14 items-center justify-between bg-background-dark/80 px-4 backdrop-blur-sm">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-text-dark">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-text-dark">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-text-dark">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col items-center px-4 pt-4 text-center">
+<img class="h-24 w-24 rounded-full object-cover" data-alt="Profile picture of Sarah Johnson" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbRcncAL6SbfiMQiGbaBQkQG8FNS-4_Y6gy4PKb4gv1JSQKiaM5RGUDxI90hl38GBW1RN9PfzDN1FHS8AjOSuaA_3q8k9r31xn92EkuqHVpf9vAe2ylSVK3SQzNFLMOHlLKEe_1wVYk5ZvNeJmbecm4mHI0b2ZWI_o5OHMdrU-R91do4-iBHHKryYdgUDVInO_h8TOc56b92hXFjRX6ELLRPyzYLkKNn-eTcqG27iIwuFOe_NBYg-AWDJt09o09vi0FHcoqittBztJ"/>
+<h1 class="mt-4 text-[28px] font-bold leading-tight text-text-dark">Sarah Johnson</h1>
+<p class="text-text-subtle-dark">Piano &amp; Vocal Coach</p>
+<div class="mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined fill text-star-yellow text-base">star</span>
+<span class="text-text-dark font-semibold">4.9</span>
+<span class="text-text-subtle-dark">(128 reviews)</span>
+</div>
+</div>
+<div class="px-4 pt-6">
+<h2 class="text-lg font-bold text-text-dark">About Me</h2>
+<p class="mt-2 text-sm leading-relaxed text-text-subtle-dark">
+      With over 15 years of experience, I bring a passionate and patient approach to teaching piano and voice. My goal is to help you find your unique musical expression. Graduate of the Juilliard School.
+    </p>
+</div>
+<div class="px-4 pt-6">
+<h2 class="text-lg font-bold text-text-dark">Instruments</h2>
+<div class="mt-2 flex flex-wrap gap-2">
+<span class="rounded-full bg-card-dark px-3 py-1.5 text-sm font-medium text-accent-light">Piano</span>
+<span class="rounded-full bg-card-dark px-3 py-1.5 text-sm font-medium text-accent-light">Voice</span>
+<span class="rounded-full bg-card-dark px-3 py-1.5 text-sm font-medium text-accent-light">Music Theory</span>
+</div>
+</div>
+<div class="pt-6">
+<h2 class="px-4 text-lg font-bold text-text-dark">Available Classes</h2>
+<div class="mt-2 flex flex-col gap-3 px-4">
+<div class="rounded-xl bg-card-dark p-4">
+<div class="flex items-start justify-between">
+<div>
+<h3 class="font-bold text-text-dark">Beginner Piano Fundamentals</h3>
+<p class="text-sm text-text-subtle-dark">30 min session</p>
+</div>
+<p class="text-lg font-bold text-text-dark">$35</p>
+</div>
+<p class="mt-2 text-sm text-text-subtle-dark">Perfect for absolute beginners. We'll cover basic posture, notes, and simple songs.</p>
+<button class="mt-4 flex w-full min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Book Now</span>
+</button>
+</div>
+<div class="rounded-xl bg-card-dark p-4">
+<div class="flex items-start justify-between">
+<div>
+<h3 class="font-bold text-text-dark">Intermediate Vocal Training</h3>
+<p class="text-sm text-text-subtle-dark">45 min session</p>
+</div>
+<p class="text-lg font-bold text-text-dark">$50</p>
+</div>
+<p class="mt-2 text-sm text-text-subtle-dark">Focus on breath control, pitch accuracy, and expanding your vocal range.</p>
+<button class="mt-4 flex w-full min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-secondary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Book Now</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-4 pt-6">
+<div class="flex items-center justify-between">
+<h2 class="text-lg font-bold text-text-dark">Reviews (128)</h2>
+<a class="text-sm font-bold text-secondary" href="#">See All</a>
+</div>
+<div class="mt-3 flex flex-col gap-4">
+<div class="rounded-xl bg-card-dark p-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="Profile picture of Alex" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARqwCZOIhPvPF-Oeew7OTwem5yfQvKfSGYz2AAL1ATRDp8Y3KiN_R3-_2LNB0J69u9iS2OhWc03ZvqJqmam9QAqE7tQSL7pwoe3ktFXeUDMyuf5q4smKESyLW6bA2LXiIqDvfDC7h849sRGSf7sOQvTiAXS0TlKqvrAgES7Nz3fUO9S7_kF5nq8my-Vm3UywwA3wpOpHV6In-Knv5PiB3j0V8KU9hsvtR6ubZpIwwLjZ1Tscoee90x9myX9pWXRwmCcVgG5iqNRaS5"/>
+<div>
+<p class="font-bold text-text-dark">Alex M.</p>
+<div class="flex items-center">
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+</div>
+</div>
+</div>
+<p class="mt-2 text-sm text-text-subtle-dark">Sarah is an amazing teacher! She makes learning piano so much fun and is incredibly patient.</p>
+</div>
+<div class="rounded-xl bg-card-dark p-4">
+<div class="flex items-center gap-3">
+<img class="h-10 w-10 rounded-full object-cover" data-alt="Profile picture of Jordan P." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQGKdB5bU9JJNdqg5EhVb5_Gk0Jftgj_HFlLt5SOPIGEn2iDx4-ruaolN3Q0ulTaZsn76stmlD0WZxZRnO1tnMM0i7J0DFGZH_7RrLix8s3gl7CDWZmfc0_a1Jcx4l0UJe6KIjFSqNlm82HVapO8Eq5hL5AJS7TLIjgnaHcYITR2hKqywNvnBC7RRXDTfoAJBrJqwtFmMllU17DIiqaWDi1bS0wabnCiKtbxUeJDPqBt2Fd0bRBZBuAxPqh6uxXKxHTZ2jlKyEAfmo"/>
+<div>
+<p class="font-bold text-text-dark">Jordan P.</p>
+<div class="flex items-center">
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+<span class="material-symbols-outlined fill text-star-yellow text-sm">star</span>
+</div>
+</div>
+</div>
+<p class="mt-2 text-sm text-text-subtle-dark">My vocal skills have improved so much since I started lessons with Sarah. Highly recommend!</p>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 h-20 bg-card-dark/90 backdrop-blur-sm border-t border-white/10">
+<div class="flex h-full items-center justify-around">
+<a class="flex flex-col items-center gap-1 text-text-subtle-dark" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-accent-light" href="#">
+<span class="material-symbols-outlined fill">school</span>
+<span class="text-xs font-bold">Instructors</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-subtle-dark" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-xs font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-subtle-dark" href="#">
+<span class="material-symbols-outlined">folder</span>
+<span class="text-xs font-medium">Library</span>
+</a>
+</div>
+</div>
+</div>
+
+</body></html>

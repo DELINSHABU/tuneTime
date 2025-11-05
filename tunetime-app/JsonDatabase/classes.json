@@ -1,0 +1,100 @@
+{
+  "classes": [
+    {
+      "id": "class_1",
+      "teacherId": "user_2",
+      "title": "Piano Basics",
+      "description": "Learn the fundamentals of piano playing, including proper technique, reading sheet music, and basic music theory.",
+      "instrument": "piano",
+      "duration": 60,
+      "price": 50,
+      "isMonthlyFree": false,
+      "level": "beginner",
+      "imageUrl": "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=800&h=600&fit=crop"
+    },
+    {
+      "id": "class_2",
+      "teacherId": "user_2",
+      "title": "Jazz Piano Masterclass",
+      "description": "Advanced jazz piano techniques, improvisation, and understanding jazz harmony.",
+      "instrument": "piano",
+      "duration": 90,
+      "price": 75,
+      "isMonthlyFree": false,
+      "level": "advanced",
+      "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&h=600&fit=crop"
+    },
+    {
+      "id": "class_3",
+      "teacherId": "user_2",
+      "title": "Monthly Free Intro - Piano",
+      "description": "Free introductory piano lesson to help you get started with your musical journey.",
+      "instrument": "piano",
+      "duration": 30,
+      "price": 0,
+      "isMonthlyFree": true,
+      "level": "beginner",
+      "imageUrl": "https://images.unsplash.com/photo-1552422535-c45813c61732?w=800&h=600&fit=crop"
+    },
+    {
+      "id": "class_4",
+      "teacherId": "user_3",
+      "title": "Beginner Guitar",
+      "description": "Start your guitar journey with proper technique, chord progressions, and basic strumming patterns.",
+      "instrument": "guitar",
+      "duration": 60,
+      "price": 45,
+      "isMonthlyFree": false,
+      "level": "beginner",
+      "imageUrl": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=800&h=600&fit=crop"
+    },
+    {
+      "id": "class_5",
+      "teacherId": "user_3",
+      "title": "Advanced Fingerstyle",
+      "description": "Master complex fingerstyle techniques and arrangements for solo guitar performance.",
+      "instrument": "guitar",
+      "duration": 75,
+      "price": 60,
+      "isMonthlyFree": false,
+      "level": "advanced",
+      "imageUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop"
+    },
+    {
+      "id": "class_6",
+      "teacherId": "user_3",
+      "title": "Blues Guitar Workshop",
+      "description": "Learn authentic blues guitar techniques, scales, and improvisation.",
+      "instrument": "guitar",
+      "duration": 60,
+      "price": 50,
+      "isMonthlyFree": false,
+      "level": "intermediate",
+      "imageUrl": "https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?w=800&h=600&fit=crop"
+    },
+    {
+      "id": "class_7",
+      "teacherId": "user_4",
+      "title": "Guitar - Level 2",
+      "description": "Intermediate guitar techniques including barre chords, scales, and music reading.",
+      "instrument": "guitar",
+      "duration": 60,
+      "price": 48,
+      "isMonthlyFree": false,
+      "level": "intermediate",
+      "imageUrl": "https://images.unsplash.com/photo-1525201548942-d8732f6617a0?w=800&h=600&fit=crop"
+    },
+    {
+      "id": "class_8",
+      "teacherId": "user_4",
+      "title": "Classical Guitar Techniques",
+      "description": "Traditional classical guitar methods and repertoire.",
+      "instrument": "guitar",
+      "duration": 60,
+      "price": 55,
+      "isMonthlyFree": false,
+      "level": "intermediate",
+      "imageUrl": "https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?w=800&h=600&fit=crop"
+    }
+  ]
+}
