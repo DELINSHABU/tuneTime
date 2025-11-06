@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { Home, Users, MessageCircle, Folder, Calendar, UserCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 
@@ -33,7 +33,20 @@ const teacherNavItems: NavItem[] = [
 
 export function BottomNav({ role }: BottomNavProps) {
   const pathname = usePathname();
+  const router = useRouter();
   const navItems = role === 'student' ? studentNavItems : teacherNavItems;
+
+  const handleNavClick = (e: React.MouseEvent, href: string, isCurrentlyActive: boolean) => {
+    e.preventDefault();
+    
+    // If clicking the same tab that's already active, force refresh
+    if (isCurrentlyActive) {
+      router.refresh();
+    }
+    
+    // Navigate to the href
+    router.push(href);
+  };
 
   return (
     <motion.nav
@@ -44,11 +57,30 @@ export function BottomNav({ role }: BottomNavProps) {
     >
       <div className="flex h-full items-center justify-around px-2">
         {navItems.map((item, index) => {
-          const isActive = pathname === item.href;
+          // Check if current path is active
+          let isActive = pathname === item.href;
+          
+          // Special case: Instructors tab should be active on teacher profile and book class pages
+          if (item.href === '/student/instructors' && 
+              (pathname?.startsWith('/student/teacher-profile') || 
+               pathname?.startsWith('/student/book-class'))) {
+            isActive = true;
+          }
+          
+          // Special case: Students tab should be active on teacher chat pages
+          if (item.href === '/teacher/students' && pathname?.startsWith('/teacher/chat')) {
+            isActive = true;
+          }
+          
           const Icon = item.icon;
 
           return (
-            <Link key={item.href} href={item.href} className="relative">
+            <a 
+              key={item.href} 
+              href={item.href} 
+              className="relative"
+              onClick={(e) => handleNavClick(e, item.href, isActive)}
+            >
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -99,7 +131,7 @@ export function BottomNav({ role }: BottomNavProps) {
                   />
                 )}
               </motion.div>
-            </Link>
+            </a>
           );
         })}
       </div>

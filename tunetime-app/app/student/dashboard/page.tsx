@@ -11,6 +11,7 @@ import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { Home, Users, MessageCircle, Folder, FileText, Video, Download, Search, Star, Music2, ArrowLeft, Clock, DollarSign, Award, Send } from 'lucide-react';
 import Link from 'next/link';
+import { StudentProfile } from '@/components/student/StudentProfile';
 
 export default function StudentDashboard() {
   const [activeTab, setActiveTab] = useState('dashboard');
@@ -18,6 +19,7 @@ export default function StudentDashboard() {
   const [currentStreak] = useState(4);
   const [selectedTeacherId, setSelectedTeacherId] = useState<string | null>(null);
   const [selectedChatId, setSelectedChatId] = useState<string | null>(null);
+  const [showProfile, setShowProfile] = useState(false);
 
   // Dashboard Section
   const DashboardContent = () => (
@@ -673,32 +675,49 @@ export default function StudentDashboard() {
   );
 
   return (
-    <PageTransition className="flex h-auto min-h-screen w-full flex-col bg-[#101022] pb-24">
-      {!selectedChatId && (
-        <Header 
-          userName="Alex" 
-          userPhoto="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200" 
-          hideWelcome={!!selectedTeacherId}
+    <div className="flex h-screen w-full flex-col bg-[#101022]">
+      {/* Student Profile Overlay */}
+      {showProfile && (
+        <StudentProfile
+          onClose={() => setShowProfile(false)}
+          userName="Alex"
+          userPhoto="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200"
+          instrument="Acoustic Guitar"
         />
       )}
 
-      {/* Content Area */}
-      <div className="flex-1">
-        {selectedChatId ? (
-          <ChatContent />
-        ) : selectedTeacherId ? (
-          <TeacherProfileContent />
-        ) : (
-          <>
-            {activeTab === 'dashboard' && <DashboardContent />}
-            {activeTab === 'instructors' && <InstructorsContent />}
-            {activeTab === 'messages' && <MessagesContent />}
-            {activeTab === 'library' && <LibraryContent />}
-          </>
-        )}
+      {/* Fixed Header */}
+      {!selectedChatId && !showProfile && (
+        <div className="sticky top-0 z-40">
+          <Header 
+            userName="Alex" 
+            userPhoto="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200" 
+            hideWelcome={!!selectedTeacherId}
+            onAvatarClick={() => setShowProfile(true)}
+          />
+        </div>
+      )}
+
+      {/* Scrollable Content Area */}
+      <div className="flex-1 overflow-y-auto pb-24">
+        <PageTransition>
+          {selectedChatId ? (
+            <ChatContent />
+          ) : selectedTeacherId ? (
+            <TeacherProfileContent />
+          ) : (
+            <>
+              {activeTab === 'dashboard' && <DashboardContent />}
+              {activeTab === 'instructors' && <InstructorsContent />}
+              {activeTab === 'messages' && <MessagesContent />}
+              {activeTab === 'library' && <LibraryContent />}
+            </>
+          )}
+        </PageTransition>
       </div>
 
-      {/* Bottom Navigation */}
+      {/* Fixed Bottom Navigation */}
+      {!showProfile && (
       <div className="fixed bottom-0 left-0 right-0 h-20 bg-[#19192C]/90 backdrop-blur-sm border-t border-white/10 z-50">
         <div className="flex h-full items-center justify-around px-2">
           {[
@@ -707,7 +726,10 @@ export default function StudentDashboard() {
             { id: 'messages', icon: MessageCircle, label: 'Messages' },
             { id: 'library', icon: Folder, label: 'Library' },
           ].map((item) => {
-            const isActive = activeTab === item.id;
+            // Mark as active if on that tab, OR if viewing related content
+            const isActive = activeTab === item.id || 
+                           (item.id === 'instructors' && selectedTeacherId) ||
+                           (item.id === 'messages' && selectedChatId);
             const Icon = item.icon;
 
             return (
@@ -715,7 +737,12 @@ export default function StudentDashboard() {
                 key={item.id}
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => setActiveTab(item.id)}
+                onClick={() => {
+                  // Reset any sub-views
+                  setSelectedTeacherId(null);
+                  setSelectedChatId(null);
+                  setActiveTab(item.id);
+                }}
                 className="flex flex-col items-center gap-1 px-3 py-2 relative"
               >
                 <Icon
@@ -743,6 +770,7 @@ export default function StudentDashboard() {
           })}
         </div>
       </div>
-    </PageTransition>
+      )}
+    </div>
   );
 }

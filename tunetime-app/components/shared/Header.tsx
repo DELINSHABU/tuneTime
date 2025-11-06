@@ -8,9 +8,10 @@ interface HeaderProps {
   userName?: string;
   userPhoto?: string;
   hideWelcome?: boolean;
+  onAvatarClick?: () => void;
 }
 
-export function Header({ userName, userPhoto, hideWelcome }: HeaderProps) {
+export function Header({ userName, userPhoto, hideWelcome, onAvatarClick }: HeaderProps) {
   return (
     <motion.header
       initial={{ y: -20, opacity: 0 }}
@@ -30,9 +31,11 @@ export function Header({ userName, userPhoto, hideWelcome }: HeaderProps) {
           </h1>
         </motion.div>
         
-        <motion.div
+        <motion.button
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
+          onClick={onAvatarClick}
+          className="cursor-pointer"
         >
           <Avatar className="w-10 h-10 border-2 border-accent dark:border-[#A8DADC]/30">
             <AvatarImage src={userPhoto} alt={userName} />
@@ -40,7 +43,7 @@ export function Header({ userName, userPhoto, hideWelcome }: HeaderProps) {
               <User className="w-5 h-5 text-primary dark:text-[#F1FAEE]" />
             </AvatarFallback>
           </Avatar>
-        </motion.div>
+        </motion.button>
       </div>
       
       {userName && !hideWelcome && (
